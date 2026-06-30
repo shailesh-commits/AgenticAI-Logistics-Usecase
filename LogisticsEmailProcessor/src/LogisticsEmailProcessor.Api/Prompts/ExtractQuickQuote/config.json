@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "description": "Extracts QuickQuote entities (OriginCity, DestinationCity, CargoType, Weight, PickupDate, ServiceLevel) from email body",
+  "execution_settings": {
+    "default": {
+      "max_tokens": 400,
+      "temperature": 0.0,
+      "top_p": 1.0
+    }
+  },
+  "input_variables": [
+    { "name": "body", "description": "Email body text (HTML stripped)" }
+  ]
+}

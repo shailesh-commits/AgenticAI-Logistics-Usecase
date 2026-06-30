@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "description": "Generates a professional B2B logistics email reply based on classification, extracted entities, and API response data",
+  "execution_settings": {
+    "default": {
+      "max_tokens": 800,
+      "temperature": 0.3,
+      "top_p": 0.95
+    }
+  },
+  "input_variables": [
+    { "name": "classification", "description": "Email classification type: LoadStatus, QuickQuote, or OrderCreate" },
+    { "name": "originalEmail", "description": "The original customer email (subject + body)" },
+    { "name": "entities", "description": "JSON of extracted entities from the email" },
+    { "name": "apiResponse", "description": "JSON response from the external Logistics API" }
+  ]
+}

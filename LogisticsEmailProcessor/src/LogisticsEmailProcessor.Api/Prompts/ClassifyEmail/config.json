@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "description": "Classifies an inbound logistics email into LoadStatus, QuickQuote, OrderCreate, or Unknown",
+  "execution_settings": {
+    "default": {
+      "max_tokens": 200,
+      "temperature": 0.0,
+      "top_p": 1.0
+    }
+  },
+  "input_variables": [
+    { "name": "subject", "description": "Email subject line" },
+    { "name": "body", "description": "Email body text (HTML stripped)" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "description": "Extracts OrderCreate entities (ShipperName, ConsigneeName, OriginAddress, DestinationAddress, CargoDescription, Weight, Dimensions, PickupDate, SpecialInstructions) from email body",
+  "execution_settings": {
+    "default": {
+      "max_tokens": 400,
+      "temperature": 0.0,
+      "top_p": 1.0
+    }
+  },
+  "input_variables": [
+    { "name": "body", "description": "Email body text (HTML stripped)" }
+  ]
+}
